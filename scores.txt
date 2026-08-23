@@ -1,0 +1,3 @@
+saad   | 1 0 0
+usman  | 0 1 0
+saad | 0 0 1
